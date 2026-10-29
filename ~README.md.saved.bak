@@ -16,15 +16,14 @@
 
 ## 🛠️ Структура репозитория и артефакты ПЕРЕПИСАТЬ
 ├── docs/
-│   ├── Test_Plan_SauceDemo.md            # Стратегия и рамки тестирования (Тест-план)
-│   ├── Bug_Reports.md                    # Баг-репорты с подробными шагами воспроизведения
-│   └── Checklist_SauceDemo.md            # Детализированный чек-лист
+│   ├── Test_Plan_SauceDemo.md            # Стратегия и рамки тестирования (Тест-план) - в процессе
+│   ├── Bug_Reports.md                    # Баг-репорты с подробными шагами воспроизведения - в процессе
 ├── mindmaps/
 │   ├── saucedemo_test_coverage.xmind     # Исходный файл майндкарты (XMind)
 │   └── saucedemo_test_coverage.png       # Экспортированное изображение для быстрого просмотра
 ├── scripts/
 │   └── xmind_to_qase_csv.py              # Скрипт конвертации майндкарты (.xmind) в CSV для Qase
-└── qase_exports/
+└── qase_integration/
 └── saucedemo_qase_import.csv         # Итоговый CSV-файл с двухуровневой структурой для Qase.io
 
 ---
