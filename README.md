@@ -1,4 +1,4 @@
-# SauceDemo QA Manual Testing & Test Engineering Portfolio 🧪
+# SauceDemo QA Manual Testing & Test Engineering 🧪
 
 Проект предназначен для демонстрации навыков **ручного тестирования, тест-дизайна, визуального проектирования (Mind Mapping), оптимизации процессов через скриптинг и работы с TMS (Qase.io)**.
 
